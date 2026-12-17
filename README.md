@@ -16,3 +16,4 @@ Open the link in Safari, tap Share, then Add to Home Screen.
 
 ## Not built yet
 Accounts, map, community reports, achievements, recommendations, admin panel, ads. Uses plain HTML/JS instead of React, so there is no build step.
+live
